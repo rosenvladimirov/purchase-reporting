@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <report
+        id="action_export_purchase_lines"
+        string="Export XLSX purchase lines"
+        model="purchase.order"
+        report_type="xlsx"
+        file="purchase_export_lines_xlsx.p_line.report_purchase_export_lines_xlsx"
+        name="p_line.report_purchase_export_lines_xlsx"
+    />
+</odoo>
